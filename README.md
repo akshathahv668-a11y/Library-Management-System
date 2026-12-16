@@ -35,3 +35,20 @@ The Library Management System is a Java-based web application designed to manage
 
 ## Author
 Developed as a Java Web Development project.
+
+## Application Screenshots
+
+### 1. Application Login
+![Application Login](Application-login.png)
+
+### 2. Library Management Dashboard
+![Dashboard](Library-managerment-system-Dashboard.png)
+
+### 3. Book Details
+![Book Details](Book-details.png)
+
+### 4. Library Details
+![Library Details](Library-details.png)
+
+### 5. Student Details
+![Student Details](Student-details.png)
